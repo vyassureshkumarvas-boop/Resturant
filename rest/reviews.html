@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kovai Restaurant</title>
+ <link rel="stylesheet" href="/rr.css">
+
+</head>
+<body class="review__body">
+  <header class="review__header">
+    <h1>Kovai Resturant</h1>
+    <p>What our customers say</p>
+  </header>
+
+  <div class="review__container">
+    <h2 class="review__h2">Customer Reviews</h2>
+
+    <div class="review">
+      <h3>Vyas</h3>
+      <div class="stars">★★★★★</div>
+      <p>The food was amazing! Loved the Margherita pizza and quick service.</p>
+    </div>
+
+    <div class="review">
+      <h3>Sanjay</h3>
+      <div class="stars">★★★★☆</div>
+      <p>Paneer Butter Masala was delicious. The ambience could be a bit better though.</p>
+    </div>
+
+    <div class="review">
+      <h3>Sabari</h3>
+      <div class="stars">★★★★★</div>
+      <p>Best biryani I’ve had in a long time. Highly recommend!</p>
+    </div>
+
+    <h2 class="review__h2">Leave a Review</h2>
+    <form class="review__form">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="rating">Rating</label>
+      <select id="rating" required>
+        <option value="">Select Rating</option>
+        <option>★★★★★</option>
+        <option>★★★★☆</option>
+        <option>★★★☆☆</option>
+        <option>★★☆☆☆</option>
+        <option>★☆☆☆☆</option>
+      </select>
+
+      <label for="review">Your Review</label>
+      <textarea id="review" rows="4" placeholder="Write your feedback..." required></textarea>
+
+      <button type="submit">Submit Review</button>
+         <a class="btn" href="/index.html">Back to Home</a>
+    </form>
+  </div>
+</body>
+</html>
